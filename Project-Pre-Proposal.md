@@ -47,6 +47,7 @@ We are taking the above project as a reference.
 **Backup project:**
 
 **Cool Cooking**
+
 This project is all about letting people know about various varieties of dishes and the way to cook them and their recipes. We also provide them with a video demonstration of cooking the dish with the help of YouTube videos. Once you succeed with your attempt you can post the experience and thus be a mentor for a new fellow who needs help with the same. We can also provide the information of the experts and thus people who are really interested in cooking can take their suggestions and also enroll in their cooking classes. We also provide information regarding where these raw stuff and utensils can be available and the distance from their current location to the destination. This way no one will miss their own regional food and also become an expert in various varieties of cooking.
 
 **Bibliography:**
